@@ -1,0 +1,15 @@
+{
+  "Page": "https://piapro.net/intl/en_character.html",
+  "Retrieved": "2026-12-07",
+  "Artist": "KEI",
+  "License": "Creative Commons Attribution-NonCommercial 3.0 Unported",
+  "LicenseURL": "https://creativecommons.org/licenses/by-nc/3.0/",
+  "LicenseSource": "https://piapro.net/license",
+  "Adaptation": "Transparent illustrations scaled and composited into local information cards. Credit appears on each card.",
+  "Files": [
+    { "File": "../Group/miku.png", "Character": "Hatsune Miku", "Image": "https://piapro.net/intl/images/ch_img_miku.png", "Rights": "Hatsune Miku © Crypton Future Media, INC. 2007" },
+    { "File": "rin.png", "Character": "Kagamine Rin", "Image": "https://piapro.net/intl/images/ch_img_rin.png", "Rights": "Kagamine Rin © Crypton Future Media, INC. 2007" },
+    { "File": "len.png", "Character": "Kagamine Len", "Image": "https://piapro.net/intl/images/ch_img_len.png", "Rights": "Kagamine Len © Crypton Future Media, INC. 2007" },
+    { "File": "luka.png", "Character": "Megurine Luka", "Image": "https://piapro.net/intl/images/ch_img_luka.png", "Rights": "Megurine Luka © Crypton Future Media, INC. 2009" }
+  ]
+}
