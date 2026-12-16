@@ -1,14 +1,14 @@
 {
   "Retrieved": "2026-12-16",
-  "Usage": "Baked 1600x1000 background for the general balance card. The runtime renderer draws the player name, balance and user ID over it. Rights remain with the respective owners. No Creative Commons license is claimed for this file.",
+  "Usage": "Baked 1600x1040 background for the general balance card. The runtime renderer draws the player name, balance and user ID over it. Rights remain with the respective owners. No Creative Commons license is claimed for this file.",
   "Files": [
     {
-      "File": "aventurine-vault.webp",
-      "Character": "Aventurine",
-      "Page": "https://honkai-star-rail.fandom.com/wiki/Aventurine/Media",
-      "Image": "https://static.wikia.nocookie.net/houkai-star-rail/images/a/a9/Character_Aventurine_Splash_Art.png/revision/latest?cb=20240327104723",
-      "Rights": "Honkai: Star Rail © COGNOSPHERE; Aventurine artwork by HoYoverse",
-      "Changes": "Official 2048x2048 splash illustration scaled to 97% and anchored right of centre on a 1600x1040 wine-black field, colour-graded with saturation/contrast lift and dual bloom passes, left edge melted into the field; added casino sunburst rays, back and front chip-ring arcs with tick marks, diagonal light shafts, gold energy sweeps, halftone dot grid, giant left chip watermark, corner hairlines, floating gold/teal/wine cards, poker chips and coins at several depths, glass shards, bokeh embers, gold dust, sparkles, framing fades, vignette and film grain; converted to WebP at quality 90"
+      "File": "jolyne-stone-free.webp",
+      "Character": "Jolyne Cujoh",
+      "Page": "https://jojowiki.com/Jolyne_Cujoh/Gallery",
+      "Image": "https://static.jojowiki.com/images/2/20/latest/20220801211442/Jolyne_ASBR_Promo_Render.png",
+      "Rights": "JoJo's Bizarre Adventure © Hirohiko Araki / Shueisha; Jolyne render © Bandai Namco / CyberConnect2",
+      "Changes": "Official 1058x1080 All-Star Battle R promo render anchored right of centre on a 1600x1040 deep plum field, colour-graded with saturation/contrast lift and dual bloom passes, left edge melted into the field; added harlequin diamond lattice, halftone screentones, manga focus lines, diagonal colour sashes, ゴゴゴ glyphs in IPAGothic, Stone Free thread sweeps, drawn butterflies, rose petals, five-point stars, glass shards, bokeh, coloured dust, framing fades, vignette and film grain; converted to WebP at quality 90"
     }
   ]
 }
