@@ -1,14 +1,21 @@
 {
   "Retrieved": "2026-12-16",
-  "Usage": "Baked 1600x1040 background for the general balance card. The runtime renderer draws the player name, balance and user ID over it. Rights remain with the respective owners. No Creative Commons license is claimed for this file.",
+  "Usage": "1600x960 background for the general balance card. The renderer adds the balance, player name, user ID, labels and credit at runtime. The illustrations retain their original rights. No separate artwork license is listed.",
   "Files": [
     {
       "File": "jolyne-stone-free.webp",
       "Character": "Jolyne Cujoh",
-      "Page": "https://jojowiki.com/Jolyne_Cujoh/Gallery",
-      "Image": "https://static.jojowiki.com/images/2/20/latest/20220801211442/Jolyne_ASBR_Promo_Render.png",
-      "Rights": "JoJo's Bizarre Adventure © Hirohiko Araki / Shueisha; Jolyne render © Bandai Namco / CyberConnect2",
-      "Changes": "Official 1058x1080 All-Star Battle R promo render anchored right of centre on a 1600x1040 deep plum field, colour-graded with saturation/contrast lift and dual bloom passes, left edge melted into the field; added harlequin diamond lattice, halftone screentones, manga focus lines, diagonal colour sashes, ゴゴゴ glyphs in IPAGothic, Stone Free thread sweeps, drawn butterflies, rose petals, five-point stars, glass shards, bokeh, coloured dust, framing fades, vignette and film grain; converted to WebP at quality 90"
+      "Page": "https://jojo-portal.com/anime/so/music/op-theme/",
+      "Image": "https://static.jojowiki.com/images/a/ac/latest/20221201153830/STONE_OCEAN_single_digital_cover.png",
+      "Source": "STONE OCEAN digital single cover, December 1, 2021 (3000x3000)",
+      "Inset": {
+        "Source": "Stone Ocean final cour countdown illustration (2048x1448)",
+        "Artist": "Masanori Shino (篠雅律)",
+        "Page": "https://jojowiki.com/Jolyne_Cujoh/Gallery",
+        "Image": "https://static.jojowiki.com/images/7/7b/latest/20221201085715/Masanori_Shino_-_Jolyne.png"
+      },
+      "Rights": "JoJo's Bizarre Adventure by Hirohiko Araki. Stone Ocean © LUCKY LAND COMMUNICATIONS/SHUEISHA, JOJO's Animation SO Project",
+      "Changes": "Isolated and reframed Jolyne and her outstretched hand from the cover. Recolored the portrait, added rim lighting and highlights, and cropped Shino's illustration into a pink and violet halftone panel. Added custom BALANCE lettering, a butterfly emblem, star coins, threads, rays and screen tones. Set the brand in Space Grotesk and the character name in Anton. Encoded as WebP at quality 94."
     }
   ]
 }
