@@ -2,6 +2,13 @@
   "Retrieved": "2026-12-16",
   "Usage": "Baked 1600x1000 background for the general balance card. The runtime renderer draws the player name, balance and user ID over it. Rights remain with the respective owners. No Creative Commons license is claimed for this file.",
   "Files": [
-    { "File": "nami-vault.webp", "Character": "Nami", "Page": "https://renewal-opbr-en.bn-ent.net/character/detail/0003.html", "Image": "https://renewal-opbr-en.bn-ent.net/assets/data/webp/character/0003_2d.png.webp", "Rights": "© Eiichiro Oda / Shueisha, Toei Animation; Bandai Namco Entertainment", "Changes": "Composited from Anime/Modern/nami.png onto a storm-vault scene with compass rings, sunburst rays, lightning bolts, halftone dots, sparkles and left/bottom gradient fades; converted to WebP at quality 84" }
+    {
+      "File": "aventurine-vault.webp",
+      "Character": "Aventurine",
+      "Page": "https://honkai-star-rail.fandom.com/wiki/Aventurine/Media",
+      "Image": "https://static.wikia.nocookie.net/houkai-star-rail/images/a/a9/Character_Aventurine_Splash_Art.png/revision/latest?cb=20240327104723",
+      "Rights": "Honkai: Star Rail © COGNOSPHERE; Aventurine artwork by HoYoverse",
+      "Changes": "Official 2048x2048 splash illustration scaled to 86% and anchored right of centre on a 1600x1000 wine-black field, left edge melted into the background; added casino sunburst rays, chip-ring arcs and tick marks, halftone dot grid, burgundy/gold/teal colour washes, bokeh embers, gold dust, sparkles, framing fades and vignette; converted to WebP at quality 90"
+    }
   ]
 }
