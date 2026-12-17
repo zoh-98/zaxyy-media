@@ -23,7 +23,8 @@ The illustrations retain their individual rights and terms of use. See the linke
 
 ## Fonts and audio
 
-- [Bangers](Fonts/OFL.Bangers.txt) by Vernon Adams is from [Google Fonts](https://github.com/google/fonts/tree/main/ofl/bangers) under the SIL Open Font License 1.1. The daily reward wordmark uses this typeface.
+- [Russo One](Fonts/OFL.RussoOne.txt) by Jovanny Lemonad is from [Google Fonts](https://github.com/google/fonts/tree/main/ofl/russoone) under the SIL Open Font License 1.1. The daily reward wordmark uses the unmodified font with layered rendering effects.
+- [Bangers](Fonts/OFL.Bangers.txt) by Vernon Adams is from [Google Fonts](https://github.com/google/fonts/tree/main/ofl/bangers) under the SIL Open Font License 1.1.
 
 - [Noto Sans Arabic](Fonts/OFL.NotoSansArabic.txt), [Space Grotesk](Fonts/OFL.SpaceGrotesk.txt) and [Anton](Fonts/OFL.Anton.txt) are from [Google Fonts](https://github.com/google/fonts) under the SIL Open Font License 1.1.
 - The unmodified [IPAGothic](https://moji.or.jp/ipafont/ipafontdownload/) typeface is distributed under the [IPA Font License v1.0](Fonts/IPA-LICENSE.txt).
